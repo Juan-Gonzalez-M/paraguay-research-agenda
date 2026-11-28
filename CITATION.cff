@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to this research agenda, please cite it as below."
+title: "Empirical macroeconomics of Paraguay: a research agenda"
+type: generic
+authors:
+  - family-names: "González Masulli"
+    given-names: "Juan Manuel"
+version: 1.0.0
+date-released: 2026-12-02
+license: CC-BY-4.0
+repository-code: "https://github.com/Juan-Gonzalez-M/paraguay-research-agenda"
+keywords:
+  - Paraguay
+  - applied macroeconomics
+  - monetary policy
+  - dollarization
+  - climate risk
+  - research agenda

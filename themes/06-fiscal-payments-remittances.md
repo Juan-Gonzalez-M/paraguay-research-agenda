@@ -1,0 +1,11 @@
+# Fiscal policy, public payments and remittances
+
+Paraguay is a small, open, partially dollarized, commodity-exporting economy with an inflation-targeting central bank. In such an economy, the fiscal stance, the payment behavior of the public sector and household income flows shape how external and agricultural shocks reach domestic demand, and how much room macroeconomic policy has to respond. Yet measurement is often the binding constraint: fiscal aggregates can be classified, deflated and scaled in several defensible ways, payment durations mix behavior with changes in who pays whom, and key household inflows such as remittances have statistical breaks. The lines below share a focus on measurement choices, transparent inference with short samples, and the distinction between what published data can and cannot identify.
+
+| Research line | Question | Method | Data (source types) | Status |
+|---|---|---|---|---|
+| Fiscal measurement and real-time budget information | How sensitive are estimates of fiscal cyclicality, stabilizers and multipliers to the classification, deflator and scaling of fiscal ratios, and how do budget revisions across published vintages change the perceived stance? | Local projections with robust inference, ratio-based (Fieller) intervals, comparison of budget vintages | Ministry of Finance central-government fiscal series and budget execution data; central bank statistical annex; IMF commodity terms-of-trade series | in progress |
+| Payment delays in public procurement | How much of the change in the duration of public payments reflects within-pair behavior versus changes in the composition of suppliers and payers? | Within/composition decomposition of payment durations; comparison of the long-delay tail across years | Public procurement agency payment records | in progress |
+| Remittances: statistical continuity and predictors | Is the published remittance series continuous across a methodological break, and do origin-country labor-market and exchange-rate variables improve out-of-sample forecasts over simple benchmarks? | Pseudo-real-time forecast evaluation with a simple benchmark, HAC and Fieller inference, structural-break test | Central bank statistical annex; IMF/FRED international series | in progress |
+
+Status vocabulary and scope are explained in the [overview](../README.md).
