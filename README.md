@@ -9,8 +9,10 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 | Piece | What it is | Repository |
 |---|---|---|
 | Does Climate Information Improve Inflation Risk Forecasts? Evidence and Limits from Paraguay | Working Paper, slides and replication package on whether climate information improves forecasts of inflation risk | [paraguay-climate-inflation](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation) |
+| Paraguay's external sector | Two Preliminary Research Briefs with slides and code: a historical evaluation of simple PYG/USD forecasting methods (no forecast is issued) and a descriptive study of substitution across origins in fertilizer imports | [paraguay-external-sector-research](https://github.com/Juan-Gonzalez-M/paraguay-external-sector-research) |
 | Paraguay Macro Database | Reproducible pipeline that turns official Paraguayan statistical publications into a versioned, queryable database (code and documentation only; users obtain the publications themselves) | [paraguay-macro-database](https://github.com/Juan-Gonzalez-M/paraguay-macro-database) |
-| Index insurance for Paraguayan soybean | Retrospective backtest of rainfall, vegetation and combined index contracts, with a replication package (v1.0.0; revision in progress) | [paraguay-agri-index-insurance](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance) |
+| Climate and Paraguayan soybean | Two Preliminary Research Briefs with slides and code: drought, heat and departmental yields, and a retrospective backtest of index-insurance contracts (earlier version archived in [paraguay-agri-index-insurance](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance)) | [paraguay-climate-agriculture-research](https://github.com/Juan-Gonzalez-M/paraguay-climate-agriculture-research) |
+| Family remittances to Paraguay | Preliminary Research Brief with slides and code on how the official remittance series is built and where it breaks | [paraguay-fiscal-remittances-research](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research) |
 
 ## Themes
 
@@ -29,6 +31,7 @@ Each theme page gives a short motivation and a table of research lines. Closely 
 
 - `published`: appeared in a peer-reviewed outlet;
 - `working paper`: complete paper with a public replication repository;
+- `research brief`: preliminary brief with slides and code in a public repository;
 - `draft`: a written draft exists;
 - `in progress`: analysis under way, no public draft yet;
 - `planned`: designed but not started.
