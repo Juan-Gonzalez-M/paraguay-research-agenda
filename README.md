@@ -8,6 +8,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 
 | Piece | What it is | Repository |
 |---|---|---|
+| Does Climate Information Improve Inflation Risk Forecasts? Evidence and Limits from Paraguay | Working Paper, slides and replication package on whether climate information improves forecasts of inflation risk | [paraguay-climate-inflation](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation) |
 | Paraguay Macro Database | Reproducible pipeline that turns official Paraguayan statistical publications into a versioned, queryable database (code and documentation only; users obtain the publications themselves) | [paraguay-macro-database](https://github.com/Juan-Gonzalez-M/paraguay-macro-database) |
 | Index insurance for Paraguayan soybean | Retrospective backtest of rainfall, vegetation and combined index contracts, with a replication package (v1.0.0; revision in progress) | [paraguay-agri-index-insurance](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance) |
 
