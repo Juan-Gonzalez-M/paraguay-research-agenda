@@ -4,7 +4,7 @@ Paraguay is a small, open, partially dollarized, commodity-exporting economy who
 
 | Research line | Question | Method | Data (source types) | Status |
 |---|---|---|---|---|
-| Policy-rate surprises and expectations | How are monetary-policy surprises, measured against published survey medians, associated with market rates, the exchange rate and later macroeconomic outcomes? | Surprise measure built with real-time information; local projections with HAC inference | Central bank statistical annex, analyst expectations survey, official reference exchange rates, IMF/FRED international series | in progress |
+| Policy-rate surprises and expectations | How are monetary-policy surprises, measured against published survey medians, associated with market rates, the exchange rate and later macroeconomic outcomes? | Monthly surprise measure (the decision minus the survey median of the same month) and descriptive associations with Newey–West inference; local projections on market rates and later outcomes are the next step | Central bank statistical annex, analyst expectations survey, official reference exchange rates, IMF/FRED international series | in progress |
 | Instant payments and cash use | How much of the fall in the average value of instant payments reflects changes in transaction mix, and how do digital payment growth and cash by denomination co-evolve? | Composition decomposition over a comparable support; descriptive analysis of real growth by denomination, without causal claims | Central bank payment system statistics, central bank statistical annex, banking indicators | in progress |
 
 Status vocabulary and scope are explained in the [overview](../README.md).
