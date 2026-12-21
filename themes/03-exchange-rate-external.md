@@ -1,4 +1,4 @@
-# Exchange rate, intervention and external shocks
+# Exchange rate and external shocks
 
 Paraguay is a small, open, partially dollarized, commodity-exporting economy whose central bank targets inflation under a floating exchange rate. The guaraní-dollar rate is therefore a central channel through which global financial conditions, commodity cycles and the policies of larger neighbors reach domestic prices and activity. The lines in this theme share a cautious empirical stance: they ask what published data can and cannot identify about exchange-rate behavior, regional exposure to global news, cross-border spillovers from Argentina, and the substitution of imported inputs when supply from a dominant origin falls. Causal claims are made only where the design supports them, and descriptive work is labelled as such.
 

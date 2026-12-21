@@ -1,6 +1,6 @@
 # Empirical macroeconomics of Paraguay: a research agenda
 
-This repository presents an empirical research agenda on the Paraguayan economy by Juan Manuel Gonzalez Masulli, an applied macroeconomist working on monetary policy, financial conditions and climate-related risk. It contains no code and no data: it describes the questions, the methods and the current status of each line of work.
+This repository presents an empirical research agenda on the Paraguayan economy by Juan Manuel González Masulli, an applied macroeconomist working on monetary policy, financial conditions and climate-related risk. It contains no code and no data: it describes the questions, the methods and the current status of each line of work.
 
 Paraguay is a small, open, commodity-exporting economy with a partially dollarized financial system and an inflation-targeting central bank. Rain-fed agriculture, river logistics and the policies of larger neighbors shape its cycle. The agenda asks how external, climate and policy shocks reach prices, credit and activity in that setting, and what published data can and cannot identify. Across lines, the approach favors explicit inference, out-of-sample evaluation and a clear separation between description, association and causal claims.
 
@@ -21,7 +21,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 |---|---|
 | [Climate, agricultural production, prices and risk](themes/01-climate-agriculture-risk.md) | How do weather, ENSO and river conditions reach crop yields, food prices and exports, and can climate information support transparent risk-transfer instruments? |
 | [Monetary policy, transmission and payments](themes/02-monetary-policy-payments.md) | How do policy decisions relate to market expectations and rates, and how is the payment system changing? |
-| [Exchange rate, intervention and external shocks](themes/03-exchange-rate-external.md) | How do global and regional shocks reach the guaraní, and what can published data identify about exchange-rate behavior? |
+| [Exchange rate and external shocks](themes/03-exchange-rate-external.md) | How do global and regional shocks reach the guaraní, and what can published data identify about exchange-rate behavior? |
 | [Banking and dollarization](themes/04-banking-dollarization.md) | How do the currency composition of the banking system and external dollar shocks shape credit and its pricing? |
 | [Inflation, prices and expectations](themes/05-inflation-expectations.md) | How well anchored are inflation expectations, how do price shocks reach them, and what does central bank communication add? |
 | [Fiscal policy, public payments and remittances](themes/06-fiscal-payments-remittances.md) | How do measurement choices shape what can be learned about the fiscal stance, public payment behavior and household income flows? |

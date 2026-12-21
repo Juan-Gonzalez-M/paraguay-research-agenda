@@ -2,13 +2,14 @@
 
 ## 2026-12-21
 
+- Version 1.1.0 is released on this date (`CITATION.cff`: `date-released` 2026-12-21; the changelog entry below of 2026-12-20 records when the content was prepared). The title of the exchange-rate theme page no longer says "intervention".
 - README and `themes/03-exchange-rate-external.md`: the exchange-rate forecasting evaluation is no longer listed (its project was withdrawn from the external-sector repository, v1.1.0); the external-sector row now describes only the fertilizer-import brief.
 
 ## 2026-12-20
 
 - Added this changelog.
 - README: the note on how theme pages are read now says that a delivered piece and the related work still in progress are listed as separate rows.
-- `CITATION.cff`: version 1.1.0, released 2026-12-20; the `type` field, which CFF 1.2.0 does not accept with the value `generic`, is removed.
+- `CITATION.cff`: version 1.1.0, prepared 2026-12-20, released 2026-12-21; the `type` field, which CFF 1.2.0 does not accept with the value `generic`, is removed.
 
 ## 2026-12-13
 
