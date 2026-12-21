@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21
+
+- README and `themes/03-exchange-rate-external.md`: the exchange-rate forecasting evaluation is no longer listed (its project was withdrawn from the external-sector repository, v1.1.0); the external-sector row now describes only the fertilizer-import brief.
+
 ## 2026-12-20
 
 - Added this changelog.
