@@ -28,7 +28,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 
 ## How to read the theme pages
 
-Each theme page gives a short motivation and a table of research lines. Closely related projects are presented as a single line. Data are described by type of source only. Status is one of:
+Each theme page gives a short motivation and a table of research lines. When a piece has been delivered and related work is still in progress, the two are listed as separate rows. Data are described by type of source only. Status is one of:
 
 - `published`: appeared in a peer-reviewed outlet;
 - `working paper`: complete paper with a public replication repository;

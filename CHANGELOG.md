@@ -1,0 +1,23 @@
+# Changelog
+
+## 2026-12-20
+
+- Added this changelog.
+- README: the note on how theme pages are read now says that a delivered piece and the related work still in progress are listed as separate rows.
+- `CITATION.cff`: version 1.1.0, released 2026-12-20; the `type` field, which CFF 1.2.0 does not accept with the value `generic`, is removed.
+
+## 2026-12-13
+
+- Theme pages updated with the delivered pieces and the lines still in progress.
+
+## 2026-12-04
+
+- Added the climate and inflation Working Paper, the credit valuation Working Paper, and the external-sector, climate-agriculture and remittances research briefs.
+
+## 2026-12-03
+
+- Index-insurance entry: retrospective backtest, revision in progress.
+
+## 2026-11-28
+
+- Initial public research agenda: overview and six theme pages.
