@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Theme pages 02, 03 and 06: the policy-rate line speaks of the gap between decisions and survey medians, the fertilizer line states its question and how its rule was fixed as the project does, and the remittance series is described as having a level shift of unestablished cause. Theme 04: one sentence corrected, and the credit-valuation line no longer lists IMF data, because its comparison with the IMF convention is reconstructed from central bank data.
+
 ## 2026-12-21
 
 - Version 1.1.0 is released on this date (`CITATION.cff`: `date-released` 2026-12-21; the changelog entry below of 2026-12-20 records when the content was prepared). The title of the exchange-rate theme page no longer says "intervention".
