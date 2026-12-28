@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Author's surname written without an accent (`Gonzalez`) in `CITATION.cff` and `README.md`.
 - README and theme page 01: added the third climate and agriculture brief, on droughts, low river levels and soybean harvests.
 - Theme pages 02, 03 and 06: the policy-rate line speaks of the gap between decisions and survey medians, the fertilizer line states its question and how its rule was fixed as the project does, and the remittance series is described as having a level shift of unestablished cause. Theme 04: one sentence corrected, and the credit-valuation line no longer lists IMF data, because its comparison with the IMF convention is reconstructed from central bank data.
 

@@ -1,6 +1,6 @@
 # Empirical macroeconomics of Paraguay: a research agenda
 
-This repository presents an empirical research agenda on the Paraguayan economy by Juan Manuel González Masulli, an applied macroeconomist working on monetary policy, financial conditions and climate-related risk. It contains no code and no data: it describes the questions, the methods and the current status of each line of work.
+This repository presents an empirical research agenda on the Paraguayan economy by Juan Manuel Gonzalez Masulli, an applied macroeconomist working on monetary policy, financial conditions and climate-related risk. It contains no code and no data: it describes the questions, the methods and the current status of each line of work.
 
 Paraguay is a small, open, commodity-exporting economy with a partially dollarized financial system and an inflation-targeting central bank. Rain-fed agriculture, river logistics and the policies of larger neighbors shape its cycle. The agenda asks how external, climate and policy shocks reach prices, credit and activity in that setting, and what published data can and cannot identify. Across lines, the approach favors explicit inference, out-of-sample evaluation and a clear separation between description, association and causal claims.
 
