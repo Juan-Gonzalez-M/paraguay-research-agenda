@@ -1,5 +1,7 @@
 # Empirical macroeconomics of Paraguay: a research agenda
 
+The views expressed are those of the author and do not necessarily reflect those of the Central Bank of Paraguay.
+
 This repository presents an empirical research agenda on the Paraguayan economy by Juan Manuel Gonzalez Masulli, an applied macroeconomist working on monetary policy, financial conditions and climate-related risk. It contains no code and no data: it describes the questions, the methods and the current status of each line of work.
 
 Paraguay is a small, open, commodity-exporting economy with a partially dollarized financial system and an inflation-targeting central bank. Rain-fed agriculture, river logistics and the policies of larger neighbors shape its cycle. The agenda asks how external, climate and policy shocks reach prices, credit and activity in that setting, and what published data can and cannot identify. Across lines, the approach favors explicit inference, out-of-sample evaluation and a clear separation between description, association and causal claims.
@@ -13,7 +15,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 | Paraguay's external sector | Preliminary Research Brief with slides and code: a descriptive study of substitution across origins in fertilizer imports | [paraguay-external-sector-research](https://github.com/Juan-Gonzalez-M/paraguay-external-sector-research) |
 | Paraguay Macro Database | Reproducible pipeline that turns official Paraguayan statistical publications into a versioned, queryable database (code and documentation only; users obtain the publications themselves) | [paraguay-macro-database](https://github.com/Juan-Gonzalez-M/paraguay-macro-database) |
 | Climate and Paraguayan soybean | Three Preliminary Research Briefs with slides and code: drought, heat and departmental yields; a retrospective backtest of index-insurance contracts; and droughts, low river levels and soybean harvests since 1981 (earlier version archived in [paraguay-agri-index-insurance](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance)) | [paraguay-climate-agriculture-research](https://github.com/Juan-Gonzalez-M/paraguay-climate-agriculture-research) |
-| Family remittances to Paraguay | Preliminary Research Brief with slides and code: measurement checks on the recorded family remittance series, its unexplained 2011 level shift, and a retrospective forecast evaluation for remittances from Spain | [paraguay-fiscal-remittances-research](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research) |
+| Family Remittances to Paraguay by Country of Origin: Measuring a Monthly Central Bank Series | Preliminary Research Brief with slides and code: measurement checks on the recorded family remittance series, its unexplained 2011 level shift, and a retrospective forecast evaluation for remittances from Spain | [paraguay-fiscal-remittances-research](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research) |
 
 ## Themes
 
@@ -38,10 +40,6 @@ Each theme page gives a short motivation and a table of research lines. When a p
 - `planned`: designed but not started.
 
 The pages state questions and methods, not findings. Results are reported only in the public pieces above.
-
-## Disclaimer
-
-The views expressed here are the author's own and do not necessarily reflect those of any institution with which the author is or has been affiliated.
 
 ## License
 
