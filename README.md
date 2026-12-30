@@ -10,7 +10,7 @@ This repository presents an empirical research agenda on the Paraguayan economy 
 
 Paraguay is a small, open, commodity-exporting economy with a partially dollarized financial system and an inflation-targeting central bank. Rain-fed agriculture, river logistics and the policies of larger neighbors shape its cycle. The agenda asks how external, climate and policy shocks reach prices, credit and activity in that setting, and what published data can and cannot identify. Across lines, the approach favors explicit inference, out-of-sample evaluation and a clear separation between description, association and causal claims.
 
-## Public pieces
+### Public pieces
 
 | Piece | What it is | Repository |
 |---|---|---|
@@ -21,7 +21,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 | Climate and Paraguayan soybean | Three Preliminary Research Briefs with slides and code: drought, heat and departmental yields; a retrospective backtest of index-insurance contracts; and droughts, low river levels and soybean harvests since 1981 (earlier version archived in [paraguay-agri-index-insurance](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance)) | [paraguay-climate-agriculture-research](https://github.com/Juan-Gonzalez-M/paraguay-climate-agriculture-research) |
 | Family Remittances to Paraguay by Country of Origin: Measuring a Monthly Central Bank Series | Preliminary Research Brief with slides and code: measurement checks on the recorded family remittance series, its unexplained 2011 level shift, and a retrospective forecast evaluation for remittances from Spain | [paraguay-fiscal-remittances-research](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research) |
 
-## Themes
+### Themes
 
 | Theme | Central question |
 |---|---|
@@ -32,7 +32,7 @@ Paraguay is a small, open, commodity-exporting economy with a partially dollariz
 | [Inflation, prices and expectations](themes/05-inflation-expectations.md) | How well anchored are inflation expectations, how do price shocks reach them, and what does central bank communication add? |
 | [Fiscal policy, public payments and remittances](themes/06-fiscal-payments-remittances.md) | How do measurement choices shape what can be learned about the fiscal stance, public payment behavior and household income flows? |
 
-## How to read the theme pages
+### How to read the theme pages
 
 Each theme page gives a short motivation and a table of research lines. When a piece has been delivered and related work is still in progress, the two are listed as separate rows. Data are described by type of source only. Status is one of:
 
@@ -45,6 +45,14 @@ Each theme page gives a short motivation and a table of research lines. When a p
 
 The pages state questions and methods, not findings. Results are reported only in the public pieces above.
 
+## Reproduce
+
+Nothing to run: this repository contains no code. Each public piece is reproduced from its own repository.
+
+## Data
+
+None: this repository contains no data.
+
 ## Repository structure
 
 `themes/` one page per theme · `CHANGELOG.md` · `CITATION.cff` · `LICENSE`.
@@ -52,3 +60,7 @@ The pages state questions and methods, not findings. Results are reported only i
 ## Citation and licence
 
 See `CITATION.cff`. Text licensed under [CC BY 4.0](LICENSE).
+
+## Use of AI tools
+
+AI tools assisted with writing and reviewing the text.
