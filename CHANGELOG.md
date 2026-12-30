@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- README: sections in the common order, with Reproduce, Data and Use of AI tools; the tables of pieces and themes are now subsections of "What it does".
 - README: common section headings and the author's disclaimer at the top. README and theme pages: each delivered piece is listed under the title of its document.
 - Author's surname written without an accent (`Gonzalez`) in `CITATION.cff` and `README.md`.
 - README and theme page 01: added the third climate and agriculture brief, on droughts, low river levels and soybean harvests.
