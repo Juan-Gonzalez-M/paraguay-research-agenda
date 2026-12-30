@@ -1,1 +1,5 @@
 .DS_Store
+# Heavy or restricted data stay in the main folder of the repository, never in Git
+**/data/external/
+**/data/restricted/*
+!**/data/restricted/README.md
